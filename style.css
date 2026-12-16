@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #1f242d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #1f242d;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #00eeff;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #00eeff;
+}
+
+section {
+    padding: 80px 8%;
+    min-height: 300px;
+}
+
+.home {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    color: #00eeff;
+    margin: 15px 0;
+}
+
+.home-content h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00eeff;
+    color: #1f242d;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section h2 {
+    color: #00eeff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #323946;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #00eeff;
+    margin-bottom: 12px;
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+/* #contact p {
+    margin: 15px 0;
+} */
+
+#contact form {
+    max-width: 500px;
+    margin: auto;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #323946;
+    color: white;
+}
+
+#contact textarea {
+    height: 120px;
+}
+
+#contact button {
+    background: #00eeff;
+    color: #1f242d;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
